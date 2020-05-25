@@ -11,7 +11,7 @@ Right-click to insert XMPL libraries, and other code sample snippets. See it in 
 
 ![Alt](https://github.com/xmpie-users/Brackets-XMPL-extension/blob/master/images/right-click_shortcuts.gif "Right-click shortcuts")
 
-Here is a better view of the available opitons:
+Here is a better view of the available right-click menu options:
 
 ![Alt](https://github.com/xmpie-users/Brackets-XMPL-extension/blob/master/images/menu.jpg "Right-click menu")
 
@@ -27,7 +27,7 @@ The menu in Brackets is customized for English as well as French and German. (So
 
 ## License
 
-The exension is free to use/modify. Refer to the [LICENSE.txt](https://github.com/xmpie-users/Brackets-XMPL-extension/blob/master/LICENSE.txt) file for more information.
+The extension is free to use/modify. Refer to the [LICENSE.txt](https://github.com/xmpie-users/Brackets-XMPL-extension/blob/master/LICENSE.txt) file for more information.
 
 This extension includes and builds on HTML5CodeHints by Coliff
 https://github.com/coliff/Brackets-HTML5CodeHints
